@@ -47,7 +47,7 @@ jobs:
       - name: Install dependencies
         run: yarn install
       - name: Create env file
-        run: cp .env.example .env
+        run: cp .env.mainnet .env
       - name: Setup Sentry key
         run: echo SENTRY_AUTH_TOKEN=${{ secrets.SENTRY_AUTH_TOKEN }} > .env.sentry-build-plugin
       - name: Build source
